@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Loveth Aderibigbe - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Loveth Deborah Aderibigbe</h1>
+    <p>Future Web Development Dual Student – SRH University Berlin (2026)</p>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>Hello, my name is Loveth Aderibigbe. I am an aspiring Web Developer preparing for my Dual Studies at SRH University Berlin. I am passionate about technology, digital communication, and building simple, clean web pages as I grow my skills in HTML, CSS, and JavaScript.</p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML & CSS</li>
+        <li>Beginner JavaScript</li>
+        <li>Digital Communication</li>
+        <li>Social Media Management</li>
+        <li>Customer Support</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: loveth3show4lyfe@gmail.com</p>
+    <p>Phone: +234 805 891 8229</p>
+</section>
+
+<footer>
+    <p>© 2025 Loveth Aderibigbe</p>
+</footer>
+
+</body>
+</html> 
